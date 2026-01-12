@@ -1,0 +1,8 @@
+   import React from 'react';
+
+   function BrowserView() {
+     return <div className="browser-view">Browser view will be shown here</div>;
+   }
+
+   export default BrowserView;
+   ```

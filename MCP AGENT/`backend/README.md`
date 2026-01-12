@@ -1,0 +1,23 @@
+   # MCP Browser Agent
+
+   This is a backend service for automating browser tasks using MCP and Playwright.
+
+   ## Setup Instructions
+
+   1. Install dependencies:
+      ```bash
+      pip install -r requirements.txt
+      ```
+   
+   2. Run the server:
+      ```bash
+      uvicorn mcp_server.server:app --reload
+      ```
+
+   ## API Documentation
+
+   - **POST /api/agent/start**: Start the browser agent.
+   - **POST /api/agent/stop**: Stop the browser agent.
+   ```
+
+#### Frontend Implementation

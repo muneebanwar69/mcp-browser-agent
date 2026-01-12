@@ -1,0 +1,13 @@
+   class DataExtractor:
+       def extract_text(self, page, selector):
+           return page.locator(selector).inner_text()
+
+       def extract_table(self, page, selector):
+           # Implement table extraction logic here
+           pass
+
+       def extract_metadata(self, page):
+           # Extract metadata like title, description
+           title = page.title()
+           return {"title": title}
+   ```

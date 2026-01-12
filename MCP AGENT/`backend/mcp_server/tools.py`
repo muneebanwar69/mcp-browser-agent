@@ -1,0 +1,11 @@
+   from playwright.async_api import Page
+
+   async def navigate_to_url(page: Page, url: str):
+       await page.goto(url)
+
+   async def extract_text(page: Page, selector: str):
+       return await page.locator(selector).text_content()
+
+   async def take_screenshot(page: Page, path: str = "screenshot.png"):
+       await page.screenshot(path=path)
+   ```

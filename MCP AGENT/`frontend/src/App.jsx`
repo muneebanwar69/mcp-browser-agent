@@ -1,0 +1,17 @@
+   import React from 'react';
+   import AgentController from './components/AgentController';
+   import DataDisplay from './components/DataDisplay';
+   import BrowserView from './components/BrowserView';
+
+   function App() {
+     return (
+       <div className="app">
+         <AgentController />
+         <BrowserView />
+         <DataDisplay />
+       </div>
+     );
+   }
+
+   export default App;
+   ```

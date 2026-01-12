@@ -1,0 +1,30 @@
+   # Setup Instructions
+
+   ## Backend
+
+   1. Install Python dependencies:
+      ```bash
+      pip install -r backend/requirements.txt
+      ```
+
+   2. Create a `.env` file in the `backend/` directory using `.env.example` as a template.
+
+   3. Run the backend server:
+      ```bash
+      uvicorn backend.mcp_server.server:app --reload
+      ```
+
+   ## Frontend
+
+   1. Navigate to the `frontend` directory.
+
+   2. Install npm dependencies:
+      ```bash
+      npm install
+      ```
+
+   3. Start the development server:
+      ```bash
+      npm run dev
+      ```
+   ```

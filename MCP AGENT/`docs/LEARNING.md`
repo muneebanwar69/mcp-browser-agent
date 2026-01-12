@@ -1,0 +1,24 @@
+   # Learning
+
+   ## MCP Concepts Learned
+
+   The Model Context Protocol (MCP) is a flexible protocol for defining and executing tools in various environments. It allows for:
+
+   - Tool discovery and registration
+   - Contextual execution of tasks
+   - Streaming data responses
+
+   ## Browser Automation Insights
+
+   Using Playwright, we can automate browser actions across different browser engines with robust handling of dynamic content and headless execution.
+
+   ## Challenges
+
+   - Managing multiple browser sessions efficiently
+   - Handling asynchronous operations with real-time updates
+
+   ## Best Practices
+
+   - Use environment variables for configuration
+   - Implement error handling and retries for robustness
+   ```

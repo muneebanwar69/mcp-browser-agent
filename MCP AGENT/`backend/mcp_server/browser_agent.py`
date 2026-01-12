@@ -1,0 +1,18 @@
+   from playwright.async_api import async_playwright
+   import asyncio
+
+   class BrowserAgent:
+       def __init__(self):
+           self.browser = None
+           self.page = None
+
+       async def start(self):
+           async with async_playwright() as p:
+               self.browser = await p.chromium.launch(headless=True)
+               self.page = await self.browser.new_page()
+               print("Browser started")
+
+       async def stop(self):
+           await self.browser.close()
+           print("Browser stopped")
+   ```

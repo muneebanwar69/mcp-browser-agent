@@ -1,0 +1,33 @@
+   from fastapi import FastAPI, WebSocket
+   import uvicorn
+   from .browser_agent import BrowserAgent
+
+   app = FastAPI()
+
+   # Initialize a BrowserAgent instance
+   agent = BrowserAgent()
+
+   # Endpoint to start the browser agent
+   @app.post("/api/agent/start")
+   async def start_agent():
+       await agent.start()
+       return {"status": "Agent started"}
+
+   # Endpoint to stop the browser agent
+   @app.post("/api/agent/stop")
+   async def stop_agent():
+       await agent.stop()
+       return {"status": "Agent stopped"}
+
+   # WebSocket endpoint for real-time updates
+   @app.websocket("/ws/agent")
+   async def websocket_endpoint(websocket: WebSocket):
+       await websocket.accept()
+       while True:
+           data = await websocket.receive_text()
+           # Send real-time updates here
+           # Example: await websocket.send_text("Update")
+   
+   if __name__ == "__main__":
+       uvicorn.run(app, host="0.0.0.0", port=8001)
+   ```

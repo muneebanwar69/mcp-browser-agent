@@ -1,0 +1,21 @@
+   import React from 'react';
+
+   function AgentController() {
+     const handleStart = async () => {
+       await fetch('/api/agent/start', { method: 'POST' });
+     };
+
+     const handleStop = async () => {
+       await fetch('/api/agent/stop', { method: 'POST' });
+     };
+
+     return (
+       <div className="agent-controller">
+         <button onClick={handleStart}>Start Agent</button>
+         <button onClick={handleStop}>Stop Agent</button>
+       </div>
+     );
+   }
+
+   export default AgentController;
+   ```
